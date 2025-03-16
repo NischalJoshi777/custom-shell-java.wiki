@@ -1,5 +1,3 @@
-Welcome to the custom-shell-java wiki!
-
 CustomShell is a simple Unix-like shell simulator implemented in Java. It supports basic shell commands such as navigating directories, managing files, executing external commands, job control, Process Management, Memory Management, User Authenticated login to the shell, and role based file access permission to the users. This project is created by the following members.
 
   1. Rutu Shah
